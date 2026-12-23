@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>長榮中學貝類館 | 網站首頁</title>
-    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
 
@@ -23,7 +23,7 @@
             <li><a href="history.html">場館歷史</a></li>
             <li><a href="gallery.html">貝殼圖鑑</a></li>
             <li><a href="science.html">科學與保育</a></li>
-            <li><a href="https://www.cjshs.tn.edu.tw/" target="_blank" class="btn-school">回校首頁</a></li>
+            <li><a href="https://www.cjshs.tn.edu.tw/" target="_blank" rel="noopener" class="btn-school">回校首頁</a></li>
         </ul>
     </nav>
 
@@ -40,13 +40,13 @@
             <p>蘇木樹老師生於民國十四年，從學生時代就對考古人類學及地球科學有濃厚興趣。民國87年得知長榮中學要建立貝類館，並捐獻656種貝類給長榮中學，也接下規劃長榮中學貝類館重任。另外也出版「台灣貝類圖鑑《長榮中學館藏貝類》」並由台灣省政府教育廳出版。</p>
         </div>
         <div class="intro-image">
-        <img src="images/su-teacher.png" alt="蘇木樹老師">
+        <img src="images/su-teacher.jpg" alt="蘇木樹老師">
     </div>
     </section>
 
     <section class="intro-section">
         <div class="intro-image">
-        <img src="images/IMG_0119.JPG" alt="貝類館實景">
+        <img src="images/museum-hall.jpg" alt="貝類館實景">
     </div>
         <div class="intro-text">
             <h2>豐富的海洋記憶</h2>
@@ -69,7 +69,7 @@
                     <li><a href="history.html">場館歷史</a></li>
                     <li><a href="gallery.html">貝殼圖鑑</a></li>
                     <li><a href="science.html">科學與保育</a></li>
-                    <li><a href="https://www.cjshs.tn.edu.tw/" target="_blank">回校首頁</a></li>
+                    <li><a href="https://www.cjshs.tn.edu.tw/" target="_blank" rel="noopener">回校首頁</a></li>
                 </ul>
             </div>
             <div class="footer-credit">
@@ -84,14 +84,6 @@
         </div>
     </footer>
 
-    <script>
-        const hamburger = document.querySelector(".hamburger");
-        const navLinks = document.querySelector(".nav-links");
-
-        hamburger.addEventListener("click", () => {
-            navLinks.classList.toggle("nav-active");
-            hamburger.classList.toggle("toggle");
-        });
-    </script>
+    <script src="js/main.js"></script>
 </body>
 </html>

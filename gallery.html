@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>長榮中學貝類館 | 貝類圖鑑</title>
-    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
 
@@ -21,9 +21,9 @@
             <li><a href="index.html">首頁</a></li>
             <li><a href="about.html">前言諸論</a></li>
             <li><a href="history.html">場館歷史</a></li>
-            <li><a href="#gallery"style="color: var(--accent-gold);">貝殼圖鑑</a></li>
+            <li><a href="gallery.html" style="color: var(--accent-gold);">貝殼圖鑑</a></li>
             <li><a href="science.html">科學與保育</a></li>
-            <li><a href="https://www.cjshs.tn.edu.tw/" target="_blank" class="btn-school">回校首頁</a></li>
+            <li><a href="https://www.cjshs.tn.edu.tw/" target="_blank" rel="noopener" class="btn-school">回校首頁</a></li>
         </ul>
     </nav>
     
@@ -34,7 +34,7 @@
         <h1>貝類圖鑑</h1>
     </header>
         <div class="filter-buttons">
-        <button class="filter-btn active" data-filter="all">全部館藏</button>
+        <button class="filter-btn active" data-filter="all">全部種類</button>
         <button class="filter-btn" data-filter="gastropoda">腹足綱</button>
         <button class="filter-btn" data-filter="bivalvia">雙殼綱</button>
         <button class="filter-btn" data-filter="cephalopoda">頭足綱</button>
@@ -43,49 +43,568 @@
     </div>
 
     <div class="shell-grid" id="shellGrid">
+        <!-- 腹足綱 -->
+        <div class="shell-card" data-category="gastropoda">
+            <div class="shell-img">
+                <img src="images/gallery/teramachia-tibiaeformis.jpg" alt="寺町渦螺" loading="lazy">
+            </div>
+            <div class="shell-info">
+                <h3>寺町渦螺</h3>
+                <p class="scientific-name">Teramachia tibiaeformis</p>
+                <span class="tag">腹足綱</span>
+                <p class="shell-source">館藏實拍．編號 0623</p>
+            </div>
+        </div>
+        <div class="shell-card" data-category="gastropoda">
+            <div class="shell-img">
+                <img src="images/gallery/murex-pecten.jpg" alt="維納斯骨螺" loading="lazy">
+            </div>
+            <div class="shell-info">
+                <h3>維納斯骨螺</h3>
+                <p class="scientific-name">Murex pecten</p>
+                <span class="tag">腹足綱</span>
+                <p class="shell-source">參考照片：<a href="https://commons.wikimedia.org/wiki/File:Fishbone_Murex_Shell_(10_cm)_(234941311).jpg" target="_blank" rel="noopener">Samuel Chow</a>／<a href="https://creativecommons.org/licenses/by/2.0" target="_blank" rel="noopener">CC BY 2.0</a></p>
+            </div>
+        </div>
+        <div class="shell-card" data-category="gastropoda">
+            <div class="shell-img">
+                <img src="images/gallery/cassis-cornuta.jpg" alt="唐冠螺" loading="lazy">
+            </div>
+            <div class="shell-info">
+                <h3>唐冠螺</h3>
+                <p class="scientific-name">Cassis cornuta</p>
+                <span class="tag">腹足綱</span>
+                <p class="shell-source">館藏實拍．編號 0312</p>
+            </div>
+        </div>
+        <div class="shell-card" data-category="gastropoda">
+            <div class="shell-img">
+                <img src="images/gallery/syrinx-aruanus.jpg" alt="大香螺" loading="lazy">
+            </div>
+            <div class="shell-info">
+                <h3>大香螺</h3>
+                <p class="scientific-name">Syrinx aruanus</p>
+                <span class="tag">腹足綱</span>
+                <p class="shell-source">館藏實拍．編號 0570</p>
+            </div>
+        </div>
+        <div class="shell-card" data-category="gastropoda">
+            <div class="shell-img">
+                <img src="images/gallery/melo-melo.jpg" alt="椰子螺" loading="lazy">
+            </div>
+            <div class="shell-info">
+                <h3>椰子螺</h3>
+                <p class="scientific-name">Cymbium melo</p>
+                <span class="tag">腹足綱</span>
+                <p class="shell-source">館藏實拍．編號 0621</p>
+            </div>
+        </div>
+        <div class="shell-card" data-category="gastropoda">
+            <div class="shell-img">
+                <img src="images/gallery/melo-amphora.jpg" alt="最大型渦螺" loading="lazy">
+            </div>
+            <div class="shell-info">
+                <h3>最大型渦螺</h3>
+                <p class="scientific-name">Melo amphora</p>
+                <span class="tag">腹足綱</span>
+                <p class="shell-source">館藏實拍．編號 0619</p>
+            </div>
+        </div>
+        <div class="shell-card" data-category="gastropoda">
+            <div class="shell-img">
+                <img src="images/gallery/murex-haustellum.jpg" alt="鷸頭骨螺" loading="lazy">
+            </div>
+            <div class="shell-info">
+                <h3>鷸頭骨螺</h3>
+                <p class="scientific-name">Murex haustellum</p>
+                <span class="tag">腹足綱</span>
+                <p class="shell-source">館藏實拍．編號 0392</p>
+            </div>
+        </div>
+        <div class="shell-card" data-category="gastropoda">
+            <div class="shell-img">
+                <img src="images/gallery/murex-aduncospinosus.jpg" alt="華南骨螺" loading="lazy">
+            </div>
+            <div class="shell-info">
+                <h3>華南骨螺</h3>
+                <p class="scientific-name">Murex aduncospinosus</p>
+                <span class="tag">腹足綱</span>
+                <p class="shell-source">館藏實拍．編號 0428</p>
+            </div>
+        </div>
+        <div class="shell-card" data-category="gastropoda">
+            <div class="shell-img">
+                <img src="images/gallery/neverita-bicolor.jpg" alt="雙領舌黃玉螺" loading="lazy">
+            </div>
+            <div class="shell-info">
+                <h3>雙領舌黃玉螺</h3>
+                <p class="scientific-name">Neverita bicolor</p>
+                <span class="tag">腹足綱</span>
+                <p class="shell-source">館藏實拍</p>
+            </div>
+        </div>
+        <div class="shell-card" data-category="gastropoda">
+            <div class="shell-img">
+                <img src="images/gallery/trochus-maculatus.jpg" alt="花斑鐘螺" loading="lazy">
+            </div>
+            <div class="shell-info">
+                <h3>花斑鐘螺</h3>
+                <p class="scientific-name">Trochus maculatus</p>
+                <span class="tag">腹足綱</span>
+                <p class="shell-source">館藏實拍．編號 0023</p>
+            </div>
+        </div>
+        <!-- 雙殼綱 -->
         <div class="shell-card" data-category="bivalvia">
-            <div class="shell-img"><img src="images/IMG_0120.JPG" alt="帚形蛤"></div>
+            <div class="shell-img">
+                <img src="images/gallery/cuspidaria.jpg" alt="帚形蛤" loading="lazy">
+            </div>
             <div class="shell-info">
                 <h3>帚形蛤</h3>
                 <p class="scientific-name">Cuspidaria sp.</p>
                 <span class="tag">雙殼綱</span>
+                <p class="shell-source">參考照片：<a href="https://commons.wikimedia.org/wiki/File:Cuspidaria_dissociata_(10.3897-zse.95.38229)_Figure_17.jpg" target="_blank" rel="noopener">Albano et al. (2019)</a>／<a href="https://creativecommons.org/licenses/by/4.0" target="_blank" rel="noopener">CC BY 4.0</a><br>同屬參考：C. dissociata</p>
             </div>
         </div>
-        <div class="shell-card" data-category="gastropoda">
-            <div class="shell-img"><img src="images/IMG_0120.JPG" alt="濾町渦螺"></div>
+        <div class="shell-card" data-category="bivalvia">
+            <div class="shell-img">
+                <img src="images/gallery/tridacna-gigas.jpg" alt="巨硨磲蛤" loading="lazy">
+            </div>
             <div class="shell-info">
-                <h3>濾町渦螺</h3>
-                <p class="scientific-name">Lyria sp.</p>
-                <span class="tag">腹足綱</span>
+                <h3>巨硨磲蛤</h3>
+                <p class="scientific-name">Tridacna gigas</p>
+                <span class="tag">雙殼綱</span>
+                <p class="shell-source">參考照片：<a href="https://commons.wikimedia.org/wiki/File:Giant_clam_black%26white_komodo.jpg" target="_blank" rel="noopener">Nick Hobgood</a>／<a href="https://creativecommons.org/licenses/by-sa/3.0" target="_blank" rel="noopener">CC BY-SA 3.0</a></p>
+            </div>
+        </div>
+        <div class="shell-card" data-category="bivalvia">
+            <div class="shell-img">
+                <img src="images/gallery/lopha-cristagalli.jpg" alt="克氏領花蠣" loading="lazy">
+            </div>
+            <div class="shell-info">
+                <h3>克氏領花蠣</h3>
+                <p class="scientific-name">Lopha cristagalli</p>
+                <span class="tag">雙殼綱</span>
+                <p class="shell-source">館藏實拍．編號 0999</p>
+            </div>
+        </div>
+        <div class="shell-card" data-category="bivalvia">
+            <div class="shell-img">
+                <img src="images/gallery/crassostrea-gigas.jpg" alt="長牡蠣" loading="lazy">
+            </div>
+            <div class="shell-info">
+                <h3>長牡蠣</h3>
+                <p class="scientific-name">Crassostrea gigas</p>
+                <span class="tag">雙殼綱</span>
+                <p class="shell-source">館藏實拍．編號 0992</p>
+            </div>
+        </div>
+        <div class="shell-card" data-category="bivalvia">
+            <div class="shell-img">
+                <img src="images/gallery/lyropecten-subnodosus.jpg" alt="小獅爪海扇蛤" loading="lazy">
+            </div>
+            <div class="shell-info">
+                <h3>小獅爪海扇蛤</h3>
+                <p class="scientific-name">Lyropecten subnodosus</p>
+                <span class="tag">雙殼綱</span>
+                <p class="shell-source">館藏實拍．編號 0963</p>
+            </div>
+        </div>
+        <div class="shell-card" data-category="bivalvia">
+            <div class="shell-img">
+                <img src="images/gallery/meretrix-lusoria.jpg" alt="文蛤" loading="lazy">
+            </div>
+            <div class="shell-info">
+                <h3>文蛤</h3>
+                <p class="scientific-name">Meretrix lusoria</p>
+                <span class="tag">雙殼綱</span>
+                <p class="shell-source">參考照片：<a href="https://commons.wikimedia.org/wiki/File:Meretrix_lusoria.jpg" target="_blank" rel="noopener">Almandine</a>／<a href="https://creativecommons.org/licenses/by-sa/3.0" target="_blank" rel="noopener">CC BY-SA 3.0</a></p>
+            </div>
+        </div>
+        <div class="shell-card" data-category="bivalvia">
+            <div class="shell-img">
+                <img src="images/gallery/tegillarca-granosa.jpg" alt="血蚶" loading="lazy">
+            </div>
+            <div class="shell-info">
+                <h3>血蚶</h3>
+                <p class="scientific-name">Tegillarca granosa</p>
+                <span class="tag">雙殼綱</span>
+                <p class="shell-source">參考照片：<a href="https://commons.wikimedia.org/wiki/File:Tegillarca_granosa_(MNHN-IM-2012-24836)_001.jpeg" target="_blank" rel="noopener">Marie HENNION</a>／<a href="https://creativecommons.org/licenses/by/4.0" target="_blank" rel="noopener">CC BY 4.0</a></p>
+            </div>
+        </div>
+        <div class="shell-card" data-category="bivalvia">
+            <div class="shell-img">
+                <img src="images/gallery/amusium-pleuronectes.jpg" alt="日月蛤" loading="lazy">
+            </div>
+            <div class="shell-info">
+                <h3>日月蛤</h3>
+                <p class="scientific-name">Amusium pleuronectes</p>
+                <span class="tag">雙殼綱</span>
+                <p class="shell-source">參考照片：<a href="https://commons.wikimedia.org/wiki/File:Naturalis_Biodiversity_Center_-_ZMA.MOLL.10738_-_Amusium_pleuronectes_(Linnaeus,_1758)_-_Pectinidae_-_Mollusc_shell.jpeg" target="_blank" rel="noopener">Naturalis</a>／<a href="https://creativecommons.org/publicdomain/zero/1.0/deed.en" target="_blank" rel="noopener">CC0</a></p>
+            </div>
+        </div>
+        <div class="shell-card" data-category="bivalvia">
+            <div class="shell-img">
+                <img src="images/gallery/perna-viridis.jpg" alt="綠殼菜蛤" loading="lazy">
+            </div>
+            <div class="shell-info">
+                <h3>綠殼菜蛤</h3>
+                <p class="scientific-name">Perna viridis</p>
+                <span class="tag">雙殼綱</span>
+                <p class="shell-source">參考照片：<a href="https://commons.wikimedia.org/wiki/File:Perna_viridis_001.jpg" target="_blank" rel="noopener">Jan Delsing</a>／Public domain</p>
+            </div>
+        </div>
+        <div class="shell-card" data-category="bivalvia">
+            <div class="shell-img">
+                <img src="images/gallery/corculum-cardissa.jpg" alt="雞心蛤" loading="lazy">
+            </div>
+            <div class="shell-info">
+                <h3>雞心蛤</h3>
+                <p class="scientific-name">Corculum cardissa</p>
+                <span class="tag">雙殼綱</span>
+                <p class="shell-source">參考照片：<a href="https://commons.wikimedia.org/wiki/File:Corculum_cardissa_002.jpg" target="_blank" rel="noopener">Jan Delsing</a>／Public domain</p>
+            </div>
+        </div>
+        <!-- 頭足綱 -->
+        <div class="shell-card" data-category="cephalopoda">
+            <div class="shell-img">
+                <img src="images/gallery/nautilus-pompilius.jpg" alt="鸚鵡螺" loading="lazy">
+            </div>
+            <div class="shell-info">
+                <h3>鸚鵡螺</h3>
+                <p class="scientific-name">Nautilus pompilius</p>
+                <span class="tag">頭足綱</span>
+                <p class="shell-source">館藏實拍．編號 1227</p>
             </div>
         </div>
         <div class="shell-card" data-category="cephalopoda">
-            <div class="shell-img"><img src="images/IMG_0120.JPG" alt="濾町渦螺"></div>
+            <div class="shell-img">
+                <img src="images/gallery/nautilus-macromphalus.jpg" alt="大臍鸚鵡螺" loading="lazy">
+            </div>
             <div class="shell-info">
-                <h3>濾町渦螺</h3>
-                <p class="scientific-name">Lyria sp.</p>
+                <h3>大臍鸚鵡螺</h3>
+                <p class="scientific-name">Nautilus macromphalus</p>
                 <span class="tag">頭足綱</span>
+                <p class="shell-source">館藏實拍．編號 1228</p>
             </div>
         </div>
-        <div class="shell-card" data-category="polyplacophora">
-            <div class="shell-img"><img src="images/IMG_0120.JPG" alt="濾町渦螺"></div>
+        <div class="shell-card" data-category="cephalopoda">
+            <div class="shell-img">
+                <img src="images/gallery/argonauta-argo.jpg" alt="扁船蛸" loading="lazy">
+            </div>
             <div class="shell-info">
-                <h3>濾町渦螺</h3>
-                <p class="scientific-name">Lyria sp.</p>
-                <span class="tag">多板綱</span>
+                <h3>扁船蛸</h3>
+                <p class="scientific-name">Argonauta argo</p>
+                <span class="tag">頭足綱</span>
+                <p class="shell-source">參考照片：<a href="https://commons.wikimedia.org/wiki/File:Argonauta_argo_Linnaeus,_1758_in_black.jpg" target="_blank" rel="noopener">Emőke Dénes</a>／<a href="https://creativecommons.org/licenses/by-sa/4.0" target="_blank" rel="noopener">CC BY-SA 4.0</a></p>
+            </div>
+        </div>
+        <div class="shell-card" data-category="cephalopoda">
+            <div class="shell-img">
+                <img src="images/gallery/argonauta-hians.jpg" alt="闊船蛸" loading="lazy">
+            </div>
+            <div class="shell-info">
+                <h3>闊船蛸</h3>
+                <p class="scientific-name">Argonauta hians</p>
+                <span class="tag">頭足綱</span>
+                <p class="shell-source">參考照片：<a href="https://commons.wikimedia.org/wiki/File:Argonauta_hians_eggcase.png" target="_blank" rel="noopener">Mgiganteus1</a>／<a href="https://creativecommons.org/licenses/by-sa/3.0/" target="_blank" rel="noopener">CC BY-SA 3.0</a></p>
+            </div>
+        </div>
+        <div class="shell-card" data-category="cephalopoda">
+            <div class="shell-img">
+                <img src="images/gallery/spirula-spirula.jpg" alt="捲殼烏賊" loading="lazy">
+            </div>
+            <div class="shell-info">
+                <h3>捲殼烏賊</h3>
+                <p class="scientific-name">Spirula spirula</p>
+                <span class="tag">頭足綱</span>
+                <p class="shell-source">參考照片：<a href="https://commons.wikimedia.org/wiki/File:Spirula_spirula1.jpg" target="_blank" rel="noopener">Ewald Heinrich Rübsaamen</a>／Public domain</p>
+            </div>
+        </div>
+        <div class="shell-card" data-category="cephalopoda">
+            <div class="shell-img">
+                <img src="images/gallery/sepia-pharaonis.jpg" alt="虎斑烏賊" loading="lazy">
+            </div>
+            <div class="shell-info">
+                <h3>虎斑烏賊</h3>
+                <p class="scientific-name">Sepia pharaonis</p>
+                <span class="tag">頭足綱</span>
+                <p class="shell-source">參考照片：<a href="https://commons.wikimedia.org/wiki/File:Sepiapharaonis.jpg" target="_blank" rel="noopener">Stickpen</a>／Public domain</p>
+            </div>
+        </div>
+        <div class="shell-card" data-category="cephalopoda">
+            <div class="shell-img">
+                <img src="images/gallery/sepia-latimanus.jpg" alt="白斑烏賊" loading="lazy">
+            </div>
+            <div class="shell-info">
+                <h3>白斑烏賊</h3>
+                <p class="scientific-name">Sepia latimanus</p>
+                <span class="tag">頭足綱</span>
+                <p class="shell-source">參考照片：<a href="https://commons.wikimedia.org/wiki/File:Broadclub_cuttlefish_sipadan.jpg" target="_blank" rel="noopener">Tongjin</a>／<a href="https://creativecommons.org/licenses/by-sa/3.0/" target="_blank" rel="noopener">CC BY-SA 3.0</a></p>
+            </div>
+        </div>
+        <div class="shell-card" data-category="cephalopoda">
+            <div class="shell-img">
+                <img src="images/gallery/sepia-esculenta.jpg" alt="真烏賊" loading="lazy">
+            </div>
+            <div class="shell-info">
+                <h3>真烏賊</h3>
+                <p class="scientific-name">Sepia esculenta</p>
+                <span class="tag">頭足綱</span>
+                <p class="shell-source">參考照片：<a href="https://commons.wikimedia.org/wiki/File:Sepia_esculenta_Osaka.jpg" target="_blank" rel="noopener">Kuribo</a>／<a href="https://creativecommons.org/licenses/by-sa/3.0" target="_blank" rel="noopener">CC BY-SA 3.0</a></p>
+            </div>
+        </div>
+        <div class="shell-card" data-category="cephalopoda">
+            <div class="shell-img">
+                <img src="images/gallery/sepioteuthis-lessoniana.jpg" alt="萊氏擬烏賊" loading="lazy">
+            </div>
+            <div class="shell-info">
+                <h3>萊氏擬烏賊</h3>
+                <p class="scientific-name">Sepioteuthis lessoniana</p>
+                <span class="tag">頭足綱</span>
+                <p class="shell-source">參考照片：<a href="https://commons.wikimedia.org/wiki/File:Calamar_de_arrecifes_(Sepioteuthis_lessoniana),_Nosy_Iranja,_Madagascar,_2025-09-17,_DD_134.jpg" target="_blank" rel="noopener">Diego Delso</a>／<a href="https://creativecommons.org/licenses/by-sa/4.0" target="_blank" rel="noopener">CC BY-SA 4.0</a></p>
+            </div>
+        </div>
+        <div class="shell-card" data-category="cephalopoda">
+            <div class="shell-img">
+                <img src="images/gallery/amphioctopus-marginatus.jpg" alt="條紋蛸" loading="lazy">
+            </div>
+            <div class="shell-info">
+                <h3>條紋蛸</h3>
+                <p class="scientific-name">Amphioctopus marginatus</p>
+                <span class="tag">頭足綱</span>
+                <p class="shell-source">參考照片：<a href="https://commons.wikimedia.org/wiki/File:Octopus_marginatus2.JPG" target="_blank" rel="noopener">Jens Petersen</a>／<a href="https://creativecommons.org/licenses/by/2.5" target="_blank" rel="noopener">CC BY 2.5</a></p>
+            </div>
+        </div>
+        <!-- 掘足綱 -->
+        <div class="shell-card" data-category="scaphopoda">
+            <div class="shell-img">
+                <img src="images/gallery/dentalium-elephantinum.jpg" alt="綠象牙貝" loading="lazy">
+            </div>
+            <div class="shell-info">
+                <h3>綠象牙貝</h3>
+                <p class="scientific-name">Dentalium elephantinum</p>
+                <span class="tag">掘足綱</span>
+                <p class="shell-source">參考照片：<a href="https://commons.wikimedia.org/wiki/File:Dentalium_elephantinum_01.jpg" target="_blank" rel="noopener">H. Zell</a>／<a href="https://creativecommons.org/licenses/by-sa/3.0" target="_blank" rel="noopener">CC BY-SA 3.0</a></p>
             </div>
         </div>
         <div class="shell-card" data-category="scaphopoda">
-            <div class="shell-img"><img src="images/IMG_0120.JPG" alt="濾町渦螺"></div>
+            <div class="shell-img">
+                <img src="images/gallery/dentalium-aprinum.jpg" alt="青象牙貝" loading="lazy">
+            </div>
             <div class="shell-info">
-                <h3>濾町渦螺</h3>
-                <p class="scientific-name">Lyria sp.</p>
+                <h3>青象牙貝</h3>
+                <p class="scientific-name">Dentalium aprinum</p>
                 <span class="tag">掘足綱</span>
+                <p class="shell-source">參考照片：<a href="https://commons.wikimedia.org/wiki/File:Dentalium_aprinum_IMG_5384_Beijing_Museum_of_Natural_History_-_NHM_of_Guangxi_-_Gulf_of_Tonkin_collection.jpg" target="_blank" rel="noopener">Bjoertvedt</a>／<a href="https://creativecommons.org/licenses/by-sa/4.0" target="_blank" rel="noopener">CC BY-SA 4.0</a></p>
             </div>
         </div>
+        <div class="shell-card" data-category="scaphopoda">
+            <div class="shell-img">
+                <img src="images/gallery/dentalium-octangulatum.jpg" alt="八角象牙貝" loading="lazy">
+            </div>
+            <div class="shell-info">
+                <h3>八角象牙貝</h3>
+                <p class="scientific-name">Dentalium octangulatum</p>
+                <span class="tag">掘足綱</span>
+                <p class="shell-source">參考照片：<a href="https://commons.wikimedia.org/wiki/File:Dentalium_octangulatum_01.JPG" target="_blank" rel="noopener">H. Zell</a>／<a href="https://creativecommons.org/licenses/by-sa/3.0" target="_blank" rel="noopener">CC BY-SA 3.0</a></p>
+            </div>
         </div>
+        <div class="shell-card" data-category="scaphopoda">
+            <div class="shell-img">
+                <img src="images/gallery/pictodentalium-vernedei.jpg" alt="大象牙貝" loading="lazy">
+            </div>
+            <div class="shell-info">
+                <h3>大象牙貝</h3>
+                <p class="scientific-name">Pictodentalium vernedei</p>
+                <span class="tag">掘足綱</span>
+                <p class="shell-source">參考照片：<a href="https://commons.wikimedia.org/wiki/File:Naturalis_Biodiversity_Center_-_RMNH.MOL.311577_-_Pictodentalium_vernedei_(Hanley,_1860)_-_Dentaliidae_-_Mollusc_shell.jpeg" target="_blank" rel="noopener">Naturalis</a>／<a href="https://creativecommons.org/publicdomain/zero/1.0/deed.en" target="_blank" rel="noopener">CC0</a></p>
+            </div>
+        </div>
+        <div class="shell-card" data-category="scaphopoda">
+            <div class="shell-img">
+                <img src="images/gallery/paradentalium-hexagonum.jpg" alt="六角象牙貝" loading="lazy">
+            </div>
+            <div class="shell-info">
+                <h3>六角象牙貝</h3>
+                <p class="scientific-name">Paradentalium hexagonum</p>
+                <span class="tag">掘足綱</span>
+                <p class="shell-source">參考照片：<a href="https://commons.wikimedia.org/wiki/File:Naturalis_Biodiversity_Center_-_RMNH.MOL.310876_-_Paradentalium_hexagonum_(Gould,_1859)_-_Dentaliidae_-_Mollusc_shell.jpeg" target="_blank" rel="noopener">Naturalis</a>／<a href="https://creativecommons.org/publicdomain/zero/1.0/deed.en" target="_blank" rel="noopener">CC0</a></p>
+            </div>
+        </div>
+        <div class="shell-card" data-category="scaphopoda">
+            <div class="shell-img">
+                <img src="images/gallery/antalis-entalis.jpg" alt="Antalis entalis" loading="lazy">
+            </div>
+            <div class="shell-info">
+                <h3>（中文名待補）</h3>
+                <p class="scientific-name">Antalis entalis</p>
+                <span class="tag">掘足綱</span>
+                <p class="shell-source">參考照片：<a href="https://commons.wikimedia.org/wiki/File:Naturalis_Biodiversity_Center_-_RMNH.MOL.310859_-_Antalis_entalis_(Linnaeus,_1758)_-_Dentaliidae_-_Mollusc_shell.jpeg" target="_blank" rel="noopener">Naturalis</a>／<a href="https://creativecommons.org/publicdomain/zero/1.0/deed.en" target="_blank" rel="noopener">CC0</a></p>
+            </div>
+        </div>
+        <div class="shell-card" data-category="scaphopoda">
+            <div class="shell-img">
+                <img src="images/gallery/antalis-vulgaris.jpg" alt="Antalis vulgaris" loading="lazy">
+            </div>
+            <div class="shell-info">
+                <h3>（中文名待補）</h3>
+                <p class="scientific-name">Antalis vulgaris</p>
+                <span class="tag">掘足綱</span>
+                <p class="shell-source">參考照片：<a href="https://commons.wikimedia.org/wiki/File:Antalis_vulgaris_01.JPG" target="_blank" rel="noopener">H. Zell</a>／<a href="https://creativecommons.org/licenses/by-sa/3.0" target="_blank" rel="noopener">CC BY-SA 3.0</a></p>
+            </div>
+        </div>
+        <div class="shell-card" data-category="scaphopoda">
+            <div class="shell-img">
+                <img src="images/gallery/antalis-inaequicostata.jpg" alt="Antalis inaequicostata" loading="lazy">
+            </div>
+            <div class="shell-info">
+                <h3>（中文名待補）</h3>
+                <p class="scientific-name">Antalis inaequicostata</p>
+                <span class="tag">掘足綱</span>
+                <p class="shell-source">參考照片：<a href="https://commons.wikimedia.org/wiki/File:Antalis_inaequicostata_01.JPG" target="_blank" rel="noopener">H. Zell</a>／<a href="https://creativecommons.org/licenses/by-sa/3.0" target="_blank" rel="noopener">CC BY-SA 3.0</a></p>
+            </div>
+        </div>
+        <div class="shell-card" data-category="scaphopoda">
+            <div class="shell-img">
+                <img src="images/gallery/dentalium-oryx.jpg" alt="Dentalium oryx" loading="lazy">
+            </div>
+            <div class="shell-info">
+                <h3>（中文名待補）</h3>
+                <p class="scientific-name">Dentalium oryx</p>
+                <span class="tag">掘足綱</span>
+                <p class="shell-source">參考照片：<a href="https://commons.wikimedia.org/wiki/File:Dentalium_oryx_(MNHN-IM-2012-13928)_002.jpeg" target="_blank" rel="noopener">Marie Hennion</a>／<a href="https://creativecommons.org/licenses/by/4.0" target="_blank" rel="noopener">CC BY 4.0</a></p>
+            </div>
+        </div>
+        <div class="shell-card" data-category="scaphopoda">
+            <div class="shell-img">
+                <img src="images/gallery/fissidentalium-zelandicum.jpg" alt="Fissidentalium zelandicum" loading="lazy">
+            </div>
+            <div class="shell-info">
+                <h3>（中文名待補）</h3>
+                <p class="scientific-name">Fissidentalium zelandicum</p>
+                <span class="tag">掘足綱</span>
+                <p class="shell-source">參考照片：<a href="https://commons.wikimedia.org/wiki/File:Naturalis_Biodiversity_Center_-_RMNH.MOL.311138_-_Fissidentalium_zelandicum_(Sowerby,_1860)_-_Dentaliidae_-_Mollusc_shell.jpeg" target="_blank" rel="noopener">Naturalis</a>／<a href="https://creativecommons.org/publicdomain/zero/1.0/deed.en" target="_blank" rel="noopener">CC0</a></p>
+            </div>
+        </div>
+        <!-- 多板綱 -->
+        <div class="shell-card" data-category="polyplacophora">
+            <div class="shell-img">
+                <img src="images/gallery/chiton-marmoratus.jpg" alt="大石鱉" loading="lazy">
+            </div>
+            <div class="shell-info">
+                <h3>大石鱉</h3>
+                <p class="scientific-name">Chiton sp.</p>
+                <span class="tag">多板綱</span>
+                <p class="shell-source">參考照片：<a href="https://commons.wikimedia.org/wiki/File:Chiton_(Chiton)_marmoratus_Gmelin,_1791_2013_002.JPG" target="_blank" rel="noopener">Veronidae</a>／<a href="https://creativecommons.org/licenses/by-sa/3.0" target="_blank" rel="noopener">CC BY-SA 3.0</a><br>同屬參考：C. marmoratus</p>
+            </div>
+        </div>
+        <div class="shell-card" data-category="polyplacophora">
+            <div class="shell-img">
+                <img src="images/gallery/liolophura-japonica.jpg" alt="大駝石鱉" loading="lazy">
+            </div>
+            <div class="shell-info">
+                <h3>大駝石鱉</h3>
+                <p class="scientific-name">Liolophura japonica</p>
+                <span class="tag">多板綱</span>
+                <p class="shell-source">參考照片：<a href="https://commons.wikimedia.org/wiki/File:Naturalis_Biodiversity_Center_-_RMNH.MOL.115720_-_Liolophura_japonica_(Lischke,_1873)_-_Chitonidae_-_Mollusc_shell.jpeg" target="_blank" rel="noopener">Naturalis</a>／<a href="https://creativecommons.org/publicdomain/zero/1.0/deed.en" target="_blank" rel="noopener">CC0</a></p>
+            </div>
+        </div>
+        <div class="shell-card" data-category="polyplacophora">
+            <div class="shell-img">
+                <img src="images/gallery/cryptochiton-stelleri.jpg" alt="巨石鱉" loading="lazy">
+            </div>
+            <div class="shell-info">
+                <h3>巨石鱉</h3>
+                <p class="scientific-name">Cryptochiton stelleri</p>
+                <span class="tag">多板綱</span>
+                <p class="shell-source">參考照片：<a href="https://commons.wikimedia.org/wiki/File:Cryptochiton_stelleri.jpg" target="_blank" rel="noopener">Jerry Kirkhart</a>／<a href="https://creativecommons.org/licenses/by/2.0" target="_blank" rel="noopener">CC BY 2.0</a></p>
+            </div>
+        </div>
+        <div class="shell-card" data-category="polyplacophora">
+            <div class="shell-img">
+                <img src="images/gallery/acanthopleura-gemmata.jpg" alt="Acanthopleura gemmata" loading="lazy">
+            </div>
+            <div class="shell-info">
+                <h3>（中文名待補）</h3>
+                <p class="scientific-name">Acanthopleura gemmata</p>
+                <span class="tag">多板綱</span>
+                <p class="shell-source">參考照片：<a href="https://commons.wikimedia.org/wiki/File:Chitonidae_-_Acanthopleura_gemmata.jpg" target="_blank" rel="noopener">Hectonichus</a>／<a href="https://creativecommons.org/licenses/by-sa/3.0" target="_blank" rel="noopener">CC BY-SA 3.0</a></p>
+            </div>
+        </div>
+        <div class="shell-card" data-category="polyplacophora">
+            <div class="shell-img">
+                <img src="images/gallery/acanthopleura-spinosa.jpg" alt="Acanthopleura spinosa" loading="lazy">
+            </div>
+            <div class="shell-info">
+                <h3>（中文名待補）</h3>
+                <p class="scientific-name">Acanthopleura spinosa</p>
+                <span class="tag">多板綱</span>
+                <p class="shell-source">參考照片：<a href="https://commons.wikimedia.org/wiki/File:Acanthopleura_spinosa_01_Pengo.jpg" target="_blank" rel="noopener">Pengo</a>／<a href="https://creativecommons.org/licenses/by-sa/3.0" target="_blank" rel="noopener">CC BY-SA 3.0</a></p>
+            </div>
+        </div>
+        <div class="shell-card" data-category="polyplacophora">
+            <div class="shell-img">
+                <img src="images/gallery/ischnochiton-comptus.jpg" alt="Ischnochiton comptus" loading="lazy">
+            </div>
+            <div class="shell-info">
+                <h3>（中文名待補）</h3>
+                <p class="scientific-name">Ischnochiton comptus</p>
+                <span class="tag">多板綱</span>
+                <p class="shell-source">參考照片：<a href="https://commons.wikimedia.org/wiki/File:Naturalis_Biodiversity_Center_-_RMNH.MOL.115635_-_Ischnochiton_comptus_(Gould,_1859)_-_Ischnochitonidae_-_Mollusc_shell.jpeg" target="_blank" rel="noopener">Naturalis</a>／<a href="https://creativecommons.org/publicdomain/zero/1.0/deed.en" target="_blank" rel="noopener">CC0</a></p>
+            </div>
+        </div>
+        <div class="shell-card" data-category="polyplacophora">
+            <div class="shell-img">
+                <img src="images/gallery/cryptoplax-larvaeformis.jpg" alt="Cryptoplax larvaeformis" loading="lazy">
+            </div>
+            <div class="shell-info">
+                <h3>（中文名待補）</h3>
+                <p class="scientific-name">Cryptoplax larvaeformis</p>
+                <span class="tag">多板綱</span>
+                <p class="shell-source">參考照片：<a href="https://commons.wikimedia.org/wiki/File:Naturalis_Biodiversity_Center_-_RMNH.MOL.115669_-_Cryptoplax_larvaeformis_(Burrow,_1815)_-_Cryptoplacidae_-_Mollusc_shell.jpeg" target="_blank" rel="noopener">Naturalis</a>／<a href="https://creativecommons.org/publicdomain/zero/1.0/deed.en" target="_blank" rel="noopener">CC0</a></p>
+            </div>
+        </div>
+        <div class="shell-card" data-category="polyplacophora">
+            <div class="shell-img">
+                <img src="images/gallery/acanthochitona-defilippii.jpg" alt="Acanthochitona defilippii" loading="lazy">
+            </div>
+            <div class="shell-info">
+                <h3>（中文名待補）</h3>
+                <p class="scientific-name">Acanthochitona defilippii</p>
+                <span class="tag">多板綱</span>
+                <p class="shell-source">參考照片：<a href="https://commons.wikimedia.org/wiki/File:Naturalis_Biodiversity_Center_-_ZMA.MOLL.92555_-_Acanthochitona_defilippii_(Tapparone_Canefri,_1874)_-_Acanthochitonidae_-_Mollusc_shell.jpeg" target="_blank" rel="noopener">Naturalis</a>／<a href="https://creativecommons.org/publicdomain/zero/1.0/deed.en" target="_blank" rel="noopener">CC0</a></p>
+            </div>
+        </div>
+        <div class="shell-card" data-category="polyplacophora">
+            <div class="shell-img">
+                <img src="images/gallery/placiphorella-velata.jpg" alt="Placiphorella velata" loading="lazy">
+            </div>
+            <div class="shell-info">
+                <h3>（中文名待補）</h3>
+                <p class="scientific-name">Placiphorella velata</p>
+                <span class="tag">多板綱</span>
+                <p class="shell-source">參考照片：<a href="https://commons.wikimedia.org/wiki/File:Naturalis_Biodiversity_Center_-_RMNH.MOL.K.2486_-_Placiphorella_velata_Carpenter_MS,_Dall,_1879_-_Mopaliidae_-_Mollusc_shell.jpeg" target="_blank" rel="noopener">Naturalis</a>／<a href="https://creativecommons.org/publicdomain/zero/1.0/deed.en" target="_blank" rel="noopener">CC0</a></p>
+            </div>
+        </div>
+        <div class="shell-card" data-category="polyplacophora">
+            <div class="shell-img">
+                <img src="images/gallery/tonicella-lineata.jpg" alt="Tonicella lineata" loading="lazy">
+            </div>
+            <div class="shell-info">
+                <h3>（中文名待補）</h3>
+                <p class="scientific-name">Tonicella lineata</p>
+                <span class="tag">多板綱</span>
+                <p class="shell-source">參考照片：<a href="https://commons.wikimedia.org/wiki/File:Tonicella-lineata.jpg" target="_blank" rel="noopener">Taollan82</a>／<a href="https://creativecommons.org/licenses/by-sa/3.0" target="_blank" rel="noopener">CC BY-SA 3.0</a></p>
+            </div>
+        </div>
+    </div>
+    <p class="shell-note">標示「館藏實拍」者為本館標本；「參考照片」取自 Wikimedia Commons，僅供辨識參考，不代表本館藏有該標本，部分照片經裁切。</p>
+    <p class="shell-empty" hidden>此分類的標本資料準備中</p>
+    </div>
+    </section>
 
-        </div> </section> <footer class="museum-footer">
+    <footer class="museum-footer">
         <div class="footer-inner">
             <div class="footer-brand">
                 <h2 class="footer-logo">長榮中學 <span>貝類館</span></h2>
@@ -100,7 +619,7 @@
                     <li><a href="history.html">場館歷史</a></li>
                     <li><a href="gallery.html">貝殼圖鑑</a></li>
                     <li><a href="science.html">科學與保育</a></li>
-                    <li><a href="https://www.cjshs.tn.edu.tw/" target="_blank">回校首頁</a></li>
+                    <li><a href="https://www.cjshs.tn.edu.tw/" target="_blank" rel="noopener">回校首頁</a></li>
                 </ul>
             </div>
             <div class="footer-credit">
@@ -115,36 +634,6 @@
         </div>
     </footer>
 
-    <script>
-        const filterBtns = document.querySelectorAll('.filter-btn');
-        const shellCards = document.querySelectorAll('.shell-card');
-        const hamburger = document.querySelector(".hamburger");
-        const navLinks = document.querySelector(".nav-links");
-        hamburger.addEventListener("click", () => {
-            navLinks.classList.toggle("nav-active");
-            hamburger.classList.toggle("toggle");
-        });
-
-        filterBtns.forEach(btn => {
-            btn.addEventListener('click', () => {
-                // 1. 切換按鈕活性樣式
-                filterBtns.forEach(b => b.classList.remove('active'));
-                btn.classList.add('active');
-
-                // 2. 執行過濾邏輯
-                const filterValue = btn.getAttribute('data-filter');
-                
-                shellCards.forEach(card => {
-                    if (filterValue === 'all' || card.getAttribute('data-category') === filterValue) {
-                        card.style.display = 'block';
-                        // 增加一個淡入動畫效果
-                        card.style.animation = 'fadeIn 0.5s ease forwards';
-                    } else {
-                        card.style.display = 'none';
-                    }
-                });
-            });
-        });
-    </script>
+    <script src="js/main.js"></script>
 </body>
 </html>
